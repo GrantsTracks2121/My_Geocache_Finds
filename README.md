@@ -19,6 +19,10 @@ the internet is the map itself (from OpenStreetMap).
 
 It works on **Windows, macOS and Linux** and is meant to be used on a desktop computer or laptop.
 
+### The My Geocache Finds Dashboard
+
+![The Dashboard, with cards for Browse by Date, Browse by Location, Trips and Favourites, Settings, and a box to load your My Finds Pocket Query](docs/images/dashboard.jpg)
+
 ### Browse Finds by Date
 
 ![Day Replay of a caching day near Leduc, Alberta, with the other days that month listed beside the map](docs/images/browse-by-date.webp)
