@@ -99,25 +99,22 @@ You download the app as one zip file, the same way you'd download any file, and 
 
 ### Download the zip file
 
-1. Go to the app's page on GitHub:
-   **<https://github.com/GrantsTracks2121/My_Geocache_Finds>**
-   (If you're reading this on GitHub, you're already there: scroll back to
-   the top of the page.)
-2. Above the list of files, click the green **Code** button.
+Each version of the app is a **release** on GitHub, with its own zip file.
+Always download the latest one.
 
-   ![The green Code button, above the list of files](docs/images/github-code-button.png)
+1. Open the latest release:
+   **<https://github.com/GrantsTracks2121/My_Geocache_Finds/releases/latest>**
+2. The page names the version, such as **1.0**, and says what's new in it.
+   Scroll down to **Assets** and click **Source code (zip)**.
+3. Your browser saves a file named with the version, such as
+   **My_Geocache_Finds-1.0.zip**, usually in your **Downloads** folder.
 
-3. A menu opens. Click **Download ZIP** at the bottom of it. You can ignore
-   everything else in the menu.
-
-   ![The Code menu, with Download ZIP at the bottom](docs/images/github-download-zip.png)
-
-4. Your browser saves a file named **My_Geocache_Finds-main.zip**, usually in
-   your **Downloads** folder.
+The examples below use version 1.0. If you downloaded a newer one, its number
+is in the file and folder names instead.
 
 ### Unzip it into a folder
 
-The zip file holds one folder, **My_Geocache_Finds-main**. That folder is the
+The zip file holds one folder, **My_Geocache_Finds-1.0**. That folder is the
 app. Put it somewhere you'll find it again, such as your **Documents** folder.
 Everything the app saves (your trips, favourites and so on) is saved in this
 folder too.
@@ -125,28 +122,28 @@ folder too.
 **Windows 10 or 11**
 
 1. Open **File Explorer** and go to your **Downloads** folder.
-2. Right-click **My_Geocache_Finds-main.zip** and choose **Extract All…**
+2. Right-click **My_Geocache_Finds-1.0.zip** and choose **Extract All…**
 3. In the window that opens, click **Browse…**, choose your **Documents**
    folder, and click **Select Folder**.
-4. Click **Extract**. The folder **My_Geocache_Finds-main** is now in Documents.
+4. Click **Extract**. The folder **My_Geocache_Finds-1.0** is now in Documents.
 
 **macOS**
 
 1. Open **Finder** and go to your **Downloads** folder.
-2. Double-click **My_Geocache_Finds-main.zip**. A folder named
-   **My_Geocache_Finds-main** appears next to it. (Safari sometimes does this
+2. Double-click **My_Geocache_Finds-1.0.zip**. A folder named
+   **My_Geocache_Finds-1.0** appears next to it. (Safari sometimes does this
    for you, so the folder may already be there.)
-3. Drag the **My_Geocache_Finds-main** folder into your **Documents** folder.
+3. Drag the **My_Geocache_Finds-1.0** folder into your **Documents** folder.
 
 **Linux**
 
 1. Open your file manager and go to your **Downloads** folder.
-2. Right-click **My_Geocache_Finds-main.zip** and choose **Extract Here**.
-3. Move the **My_Geocache_Finds-main** folder into your **Documents** folder.
+2. Right-click **My_Geocache_Finds-1.0.zip** and choose **Extract Here**.
+3. Move the **My_Geocache_Finds-1.0** folder into your **Documents** folder.
 
-Or, in a terminal: `unzip ~/Downloads/My_Geocache_Finds-main.zip -d ~/Documents`
+Or, in a terminal: `unzip ~/Downloads/My_Geocache_Finds-1.0.zip -d ~/Documents`
 
-**Check:** open the **My_Geocache_Finds-main** folder. You should see files
+**Check:** open the **My_Geocache_Finds-1.0** folder. You should see files
 such as `serve.py`, `index.html` and `README.md` straight away. If instead you
 see another folder with the same name, open that one: that's the app's folder.
 
@@ -311,16 +308,18 @@ copy the whole folder.
 
 ## Updating the app
 
-When a new version of the app is on GitHub, you get it the same way you got
-the app: as a new zip file. The new version is a separate folder, so your
-old one stays as it is until you're happy with the new one.
+Your version is shown at the bottom of the Dashboard. To see if there's a
+newer one, open the
+[latest release](https://github.com/GrantsTracks2121/My_Geocache_Finds/releases/latest).
+[CHANGELOG.md](CHANGELOG.md) lists what's new in every version.
+
+You get a new version the same way you got the app: as a new zip file. It
+unzips into its own folder, named with its version, so your old one stays as
+it is until you're happy with the new one.
 
 1. Stop the app: click in its terminal window and press **Control-C**.
-2. If your app's folder is still named **My_Geocache_Finds-main**, rename it,
-   for example to **My_Geocache_Finds-old**. Otherwise the new version can
-   unzip into your old folder instead of making its own.
-3. Download the new zip file and unzip it, as in [step 2](#2-get-the-app).
-4. Copy these files and folders from your old folder into the new one. Any
+2. Download the new zip file and unzip it, as in [step 2](#2-get-the-app).
+3. Copy these files and folders from your old folder into the new one. Any
    you don't have, skip: for example, there's no `trips.json` if you've
    never made a trip.
 
@@ -336,8 +335,8 @@ old one stays as it is until you're happy with the new one.
    | `brasscaps/` | your Alberta Brass Cap Cache finds |
    | `geonames/` | town names (saves downloading them again) |
 
-5. Start the app from the **new** folder, as in [step 3](#3-start-the-app).
-6. Load your My Finds file again, as in [step 4](#4-load-your-finds), so
+4. Start the app from the **new** folder, as in [step 3](#3-start-the-app).
+5. Load your My Finds file again, as in [step 4](#4-load-your-finds), so
    your caching days are rebuilt with the new version.
 
 Check that your trips, favourites and caching days are all there. Then you

@@ -304,8 +304,9 @@ def take_finds_upload(filename, tmp):
 
 class Handler(SimpleHTTPRequestHandler):
     def guess_type(self, path):
-        # LICENSE has no extension; show it in the browser instead of downloading it
-        if Path(path).name == "LICENSE":
+        # LICENSE (no extension) and CHANGELOG.md, linked from the Dashboard
+        # footer: show them in the browser as text instead of downloading them
+        if Path(path).name == "LICENSE" or Path(path).suffix == ".md":
             return "text/plain; charset=utf-8"
         return super().guess_type(path)
 

@@ -165,7 +165,7 @@
     Replaces your finds: every caching day, place name and log is rebuilt from it. This takes about half a minute.</div>
 </div>
 
-<footer class="credit">My Geocache Finds · © 2026 Grant S. Wilson · <a href="LICENSE" target="_blank">MIT License</a></footer>
+<footer class="credit">My Geocache Finds <a href="CHANGELOG.md" target="_blank" id="app-version" title="What's new in each version"></a> · © 2026 Grant S. Wilson · <a href="LICENSE" target="_blank">MIT License</a></footer>
 
 </div><!-- .page -->
 
@@ -177,6 +177,7 @@
 (function () {
   "use strict";
   const served = location.protocol.startsWith("http");
+  document.getElementById("app-version").textContent = Finds.VERSION;
   if (!served) document.getElementById("file-notice").hidden = false;
 
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

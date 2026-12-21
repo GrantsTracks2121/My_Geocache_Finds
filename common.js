@@ -1,6 +1,9 @@
 // Small helpers shared by the Dashboard, Trips and Days Replay pages.
 window.Finds = (function () {
   "use strict";
+  // The app's version: the one place it is set. Shown in the Dashboard
+  // footer. Change it for each release and add the release to CHANGELOG.md.
+  const VERSION = "1.0";
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
@@ -93,6 +96,6 @@ window.Finds = (function () {
   }
   if (document.body) checkServer(); else document.addEventListener("DOMContentLoaded", checkServer);
 
-  return { MONTHS, WEEKDAYS, esc, prettyDate, dateRange, daySpan, region, regionsText, tripDays, plural,
+  return { VERSION, MONTHS, WEEKDAYS, esc, prettyDate, dateRange, daySpan, region, regionsText, tripDays, plural,
     PLACE_LEVELS, placeValue, inPlace };
 })();
