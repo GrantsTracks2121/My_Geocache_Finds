@@ -19,6 +19,22 @@ the internet is the map itself (from OpenStreetMap).
 
 It works on **Windows, macOS and Linux** and is meant to be used on a desktop computer or laptop.
 
+### Browse Finds by Date
+
+![Day Replay of a caching day near Leduc, Alberta, with the other days that month listed beside the map](docs/images/browse-by-date.webp)
+
+### Browse Finds by Location
+
+![Browse by Location, listing countries by number of finds, with a calendar for each year of caching on the map](docs/images/browse-by-location.png)
+
+### Save Multiple Caching Days to a "Trip"
+
+![The Trips page, with a form for a new trip and a list of trips with their dates, caching days and notes](docs/images/trips.png)
+
+### Mark Trips and Caches as "Favs"
+
+![The Favourites page, listing favourite trips, days and caches](docs/images/favourites.png)
+
 ---
 
 ## What you need
