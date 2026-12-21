@@ -1017,7 +1017,9 @@
 
   async function start() {
     const month = params.get("month");
-    if (month && /^\d{4}-\d{2}$/.test(month) && params.get("country")) {
+    // A month from Browse by Location (day-replay.html?month=2023-05, with the
+    // place, if any: none means All places)
+    if (month && /^\d{4}-\d{2}$/.test(month)) {
       place = {};
       for (const l of Finds.PLACE_LEVELS) if (params.get(l)) place[l] = params.get(l);
       tripDayList = DAYS.filter(d => d.date.startsWith(month) && d.stops.some(s => Finds.inPlace(s, place)));
@@ -1026,7 +1028,7 @@
         back.set("year", month.slice(0, 4));
         const monthName = new Date(Date.UTC(+month.slice(0, 4), +month.slice(5) - 1, 1))
           .toLocaleString("en-CA", { month: "long", year: "numeric", timeZone: "UTC" });
-        narrowTo(place.town || place.state || place.country, monthName + " · " + Finds.plural(tripDayList.length, "caching day"),
+        narrowTo(place.town || place.state || place.country || "All places", monthName + " · " + Finds.plural(tripDayList.length, "caching day"),
           "location.html?" + back.toString(), "← Browse by Location");
       } else {
         place = null;
