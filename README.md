@@ -301,10 +301,47 @@ Everything you add is saved in the app's folder:
 | `places.json` | your My Places |
 | `settings.json` | your Dashboard settings |
 | `profile/` | your Dashboard picture and background |
-| `brasscaps/brasscaps.json` | your Alberta Brass Cap Cache finds |
+| `brasscaps/` | your Alberta Brass Cap Cache finds |
+| `geonames/` | the town names lookup from step 5 (optional: it can be built again, but that means downloading about 400 MB) |
 
 To back up your data, copy these. To move the app to a new folder or computer,
 copy the whole folder.
+
+---
+
+## Updating the app
+
+When a new version of the app is on GitHub, you get it the same way you got
+the app: as a new zip file. The new version is a separate folder, so your
+old one stays as it is until you're happy with the new one.
+
+1. Stop the app: click in its terminal window and press **Control-C**.
+2. If your app's folder is still named **My_Geocache_Finds-main**, rename it,
+   for example to **My_Geocache_Finds-old**. Otherwise the new version can
+   unzip into your old folder instead of making its own.
+3. Download the new zip file and unzip it, as in [step 2](#2-get-the-app).
+4. Copy these files and folders from your old folder into the new one. Any
+   you don't have, skip: for example, there's no `trips.json` if you've
+   never made a trip.
+
+   | Copy this | What it holds |
+   |---|---|
+   | `*.gpx` | your My Finds Pocket Query |
+   | `data/` | your caching days |
+   | `trips.json` | your trips |
+   | `favorites.json` | your starred days, trips and caches |
+   | `places.json` | your My Places |
+   | `settings.json` | your Dashboard settings |
+   | `profile/` | your Dashboard picture and background |
+   | `brasscaps/` | your Alberta Brass Cap Cache finds |
+   | `geonames/` | town names (saves downloading them again) |
+
+5. Start the app from the **new** folder, as in [step 3](#3-start-the-app).
+6. Load your My Finds file again, as in [step 4](#4-load-your-finds), so
+   your caching days are rebuilt with the new version.
+
+Check that your trips, favourites and caching days are all there. Then you
+can delete the old folder.
 
 ---
 
